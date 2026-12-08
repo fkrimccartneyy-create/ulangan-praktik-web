@@ -1,4 +1,3 @@
-script.js
 
 emailjs.init({
     publicKey: "0-Mk9rMZzKISdZauA"
